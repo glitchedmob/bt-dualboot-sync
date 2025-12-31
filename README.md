@@ -70,6 +70,10 @@ sudo python main.py --dry-run --windows-path /mnt/windows
 
 The tool handles both classic Bluetooth (LinkKey) and BLE devices (IRK/LTK).
 
+## Inspiration
+
+This project was inspired by [this guide](https://github.com/spxak1/weywot/blob/main/guides/bt_dualboot.md) on Bluetooth dual-boot configuration.
+
 ## Requirements
 
 - Your Windows partition must be mounted and accessible
